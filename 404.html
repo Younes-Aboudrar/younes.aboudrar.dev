@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<script>
+			(function () {
+				var theme;
+				try { theme = localStorage.getItem('theme'); } catch {}
+				var dark = theme
+					? theme === 'dark'
+					: window.matchMedia('(prefers-color-scheme: dark)').matches;
+				document.documentElement.classList.toggle('dark', dark);
+			})();
+		</script>
+		<link href="/_app/immutable/entry/start.Dysbaony.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DclECHGd.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/D36rzbCR.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Uqyuzt7z.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DPJma_ve.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BiLOtaSo.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/app.C1m2JLp9.js" rel="modulepreload">
+		<link href="/_app/immutable/nodes/0.DSFwUwMC.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DK3Fl9T5.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DEsQ6tKS.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Cb1Z_49R.js" rel="modulepreload">
+		
+		<link href="/_app/immutable/assets/0.Bfbch5pJ.css" rel="stylesheet">
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">
+			<script>
+				{
+					__sveltekit_gpjyny = {
+						base: "",
+						version: "1796010447848"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("/_app/immutable/entry/start.Dysbaony.js").then(async (kit) => {
+						kit.init(__sveltekit_gpjyny);
+						const app = await import("/_app/immutable/entry/app.C1m2JLp9.js");
+						kit.start(app, element);
+					});
+				}
+			</script>
+		</div>
+	</body>
+</html>
